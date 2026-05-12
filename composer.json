@@ -1,7 +1,7 @@
 {
     "name": "kopa/php-backup-utility",
     "require": {
-        "phpunit/phpunit": "^8.5"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload":{
         "classmap": [
